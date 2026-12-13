@@ -133,7 +133,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	ragik: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "UU",
+		natDexTier: "UUBL",
 	},
 	pallapad: {
 		tier: "OU",
@@ -178,7 +178,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	delphoxtanosomega: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "UU",
+		natDexTier: "UUBL",
 	},
 	sinester: {
 		tier: "OU",

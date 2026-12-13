@@ -7764,26 +7764,20 @@
         "level": 77,
         "sets": [
             {
-                "role": "Fast Attacker",
-                "movepool": ["Bug Buzz", "Dark Pulse", "Giga Drain", "Knock Off", "Psychic", "U-turn"],
+                "role": "Fast Support",
+                "movepool": ["Aerial Ace", "Bug Buzz”, Close Combat", "First Impression", "Knock Off", "Rock Tomb", "U-turn", "Moonlight"],
                 "abilities": ["Technician"],
-                "teraTypes": ["Bug", "Dark"]
+                "teraTypes": ["Bug", "Flying", "Fighting"]
             },
             {
                 "role": "Fast Attacker",
-                "movepool": ["Aerial Ace", "Close Combat", "First Impression", "Knock Off", "Pursuit", "Rock Tomb", "U-turn"],
-                "abilities": ["Moxie", "Technician"],
-                "teraTypes": ["Bug", "Dark", "Fighting"]
+                "movepool": ["Bug Buzz", "Dark Pulse", "Giga Drain", "Nasty Plot", "Psychic", "U-Turn"],
+                "abilities": ["Technician"],
+                "teraTypes": ["Psychic", "Dark", "Grass"]
             },
             {
                 "role": "Setup Sweeper",
-                "movepool": ["Bug Buzz", "Dark Pulse", "Giga Drain", "Nasty Plot", "Psychic"],
-                "abilities": ["Technician"],
-                "teraTypes": ["Bug", "Dark", "Grass"]
-            },
-            {
-                "role": "Setup Sweeper",
-                "movepool": ["Aerial Ace", "Bug Bite", "Fell Stinger", "Knock Off", "Leech Life", "Rock Tomb", "Sucker Punch", "Swords Dance"],
+                "movepool": ["Aerial Ace", "Bug Bite", "Knock Off", "Rock Tomb", "Sucker Punch", "Swords Dance"],
                 "abilities": ["Moxie", "Technician"],
                 "teraTypes": ["Bug", "Dark"]
             }
@@ -7866,6 +7860,23 @@
                 "movepool": ["Megahorn", "Gunk Shot", "Flare Blitz", "U-Turn", "Power Whip"],
                 "abilities": ["Smoldering End", "Compound Eyes"],
                 "teraTypes": ["Fire", "Grass", "Bug"]
+            }
+        ]
+    },
+    "cryoctagon": {
+        "level": 87,
+        "sets": [
+            {
+                "role": "Bulky Support",
+                "movepool": ["Freeze-Dry", "Knock Off", "Rapid Spin", "Parting Shot", "Toxic", "Haze", "Recover"],
+                "abilities": ["Refrigerate"],
+                "teraTypes": ["Steel", "Ghost"]
+            },
+            {
+                "role": "Bulky Attacker",
+                "movepool": ["Rapid Spin", "Freeze-Dry", "Flash Cannon", "Parting Shot", "Recover"],
+                "abilities": ["Refrigerate"],
+                "teraTypes": ["Steel"]
             }
         ]
     }
