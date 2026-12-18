@@ -18830,7 +18830,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		baseSpecies: "Weavile",
 		forme: "Tanoso",
 		types: ["Ghost", "Rock"],
-		baseStats: {hp: 70, atk: 75, def: 45, spa: 115, spd: 85, spe: 120},
+		baseStats: {hp: 70, atk: 65, def: 45, spa: 125, spd: 85, spe: 120},
 		abilities: {0: "Fossilize"},
 		heightm: 1,
 		weightkg: 21.7,
