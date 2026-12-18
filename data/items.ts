@@ -7700,6 +7700,11 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 			// Normally STAB is 1.5×, Adaptability is 2.0× — we'll boost it to 2.0 or 2.5 accordingly
 			return this.chainModify(attacker.hasAbility('adaptability') ? 1.25 : 1.33); 
 		},
+
+
+				this.add('-message', `${pokemon.name} broke its Power Sash!`);
+				this.add('-message', `${pokemon.name}'s innate power is overflowing!`);
+
 		num: -1003,
 		gen: 9,
 	},	*/
@@ -7710,7 +7715,6 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		onStart(pokemon) {
 			if (pokemon.useItem()) {
 				pokemon.addVolatile('powersash');
-				this.add('-message', `${pokemon.name} broke its Power Sash!`);
 				this.add('-message', `${pokemon.name}'s innate power is overflowing!`);
 			}
 		},

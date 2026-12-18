@@ -911,10 +911,16 @@ export const Conditions: import('../sim/dex-conditions').ConditionDataTable = {
 	powersash: {
 		name: 'Power Sash',
 		noCopy: true,
+		onStart(pokemon) {
+			this.add('-start', pokemon, 'Power Sash', '[silent]');
+		},
 		onModifyAtk(atk, pokemon, target, move) {
 			if (pokemon.hasType(move.type)) {
 				return this.chainModify([5325, 4096]);
 			}
+		},
+		onEnd(pokemon) {
+			this.add('-end', pokemon, 'Power Sash', '[silent]');
 		},
 		onSwitchOut(pokemon) {
 			pokemon.removeVolatile('powersash');
