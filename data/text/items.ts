@@ -2439,8 +2439,8 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 	},
 	powersash: {
 		name: "Power Sash",
-		desc: "When the holder uses its first same-type attack, the move receives a 2x STAB boost instead of 1.5x. If the holder has the Adaptability Ability, the STAB boost becomes 2.5x instead. Single use.",
-		shortDesc: "First STAB is 2x instead of 1.5x; 2.5x if Adaptability. Single use.",
+		desc: "On switch-in, the holder consumes this item, and its Attack is multiplied by 1.3 when using STAB moves. The effect ends when the holder switches out. Single use.",
+		shortDesc: "Consumed on switch-in. 1.3x Attack on STAB moves until switch out.",
 	},
 	megalite: {
 		name: "Megalite",

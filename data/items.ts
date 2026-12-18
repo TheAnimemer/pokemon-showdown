@@ -7679,7 +7679,7 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -1002,
 		gen: 6,
-	},
+	}, /*
 	powersash: {
 		name: "Power Sash",
 		spritenum: 30,
@@ -7702,7 +7702,21 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 		},
 		num: -1003,
 		gen: 9,
-	},	
+	},	*/
+	powersash: {
+		name: "Power Sash",
+		spritenum: 30,
+		fling: { basePower: 20 },
+		onStart(pokemon) {
+			if (pokemon.useItem()) {
+				pokemon.addVolatile('powersash');
+				this.add('-message', `${pokemon.name} broke its Power Sash!`);
+				this.add('-message', `${pokemon.name}'s innate power is overflowing!`);
+			}
+		},
+		num: -1003,
+		gen: 9,
+	},
 	megalite: {
 		name: "Megalite",
 		spritenum: 129,

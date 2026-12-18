@@ -908,4 +908,16 @@ export const Conditions: import('../sim/dex-conditions').ConditionDataTable = {
 			pokemon.removeVolatile('Blast Puke');
 		},
 	},
+	powersash: {
+		name: 'Power Sash',
+		noCopy: true,
+		onModifyAtk(atk, pokemon, target, move) {
+			if (pokemon.hasType(move.type)) {
+				return this.chainModify([5325, 4096]);
+			}
+		},
+		onSwitchOut(pokemon) {
+			pokemon.removeVolatile('powersash');
+		},
+	},
 };
